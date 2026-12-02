@@ -1,0 +1,9 @@
+artist,title,version,bpm,key,genre,subgenre,energy,duration,groove,vocals,percussion,bassline,mood,crates
+Example Artist,Warehouse Postcard,Original Mix,127,Am,Tech House,Groovy,6,6:20,rolling;shuffling,vocal hook,shakers;claps,rolling,late-night,Imported
+Example Artist,Warehouse Postcard,Example Remixer Remix,128,9A,Tech House,Peak,8,5:58,driving,chopped vocals,claps;open hats,rubbery,peak-time,Imported
+Sample Duo,Sunday Swimwear,Extended Mix,124,F#m,Funky House,Disco,6,6:05,funky;disco,diva vocal,bongos;claps,slap;walking,cheeky;nostalgic,Imported
+Sample Duo,Glitter Invoice,Original Mix,123,4A,Funky House,Filter,5,5:40,funky,vocal hook,congas,funky,warm,Imported
+Placeholder Palms,Marina Wi-Fi,Original Mix,112,E,Tropical House,Island,4,4:30,bouncy,female vocal,steel drums;marimba,plucky,sunny;beachy,Imported
+Placeholder Palms,Ferry Timetable,Extended Mix,118,1m,Tropical House,Deep,5,5:15,laid-back,sparse vocals,shakers,deep,warm,Imported
+Test Pattern,Rolling Credits,Dub Mix,126,7A,Tech House,Minimal,,6:40,hypnotic,instrumental,minimal,sub,dark;late-night,Imported
+Test Pattern,Unknown Promo,,,,Tech House,,,,,,,,,Imported
